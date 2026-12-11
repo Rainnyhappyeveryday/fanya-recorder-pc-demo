@@ -1,0 +1,43 @@
+/* The desktop shell remains wide; each product flow uses the same portrait column. */
+.pc{width:100vw;height:100dvh;min-width:900px;min-height:680px;box-shadow:none}
+.pcmain{background:#fff}
+.pc .pccol,.pc .pccol.classroom-col,.pc .pccol.detailcol{width:390px;max-width:calc(100% - 32px);margin:24px auto}
+.pc .pccol.detailcol{position:relative;height:calc(100% - 48px)}
+.pc .detailcol .content{height:100%;padding:0 0 98px;overflow:auto}
+.pc .detailcol .player{max-width:none}
+.pc .detailcol .floating-actions{position:absolute;left:0;right:0;bottom:10px;margin:0;justify-content:space-between}
+.pc .detailcol .tabs{gap:4px;justify-content:space-between}
+.pc .detailcol .tab{min-width:0}
+.pc .class-primary button{height:77px}
+.pc .class-row{height:61px}
+.pcside button{display:flex;align-items:center;gap:10px;width:100%;line-height:1;height:46px}
+.pcside button .icon-svg{width:16px;height:16px;filter:brightness(0) invert(.82)}
+.pcside button.active .icon-svg{filter:brightness(0) invert(1)}
+.class-square .icon-svg{width:21px;height:21px}
+.class-tools .icon-svg,.class-nav .record-entry .icon-svg{filter:none}
+.class-tools button:first-child,.mobile .class-tools button:first-child,.pc-classroom .class-tools button:first-child{background:#fff;border:1px solid #dfe6f0;border-radius:8px;width:36px;height:36px}
+.class-tools button:first-child:hover,.class-nav .record-entry:hover{background:#eff6ff;border-color:#8bb9ff}
+.class-tools .icon-svg,.class-nav .record-entry .icon-svg{width:22px;height:22px}
+.class-nav .record-entry{background:#fff;border:1px solid #dfe6f0}
+.tabs{height:46px;border-bottom:0;align-items:center;justify-content:space-between;gap:4px;margin-top:7px;margin-bottom:13px}
+.tab{min-width:0;flex:1;height:37px;padding:0 4px;color:#4c586c;border:0;border-radius:11px;font-size:13px}
+.tab.active{background:#edf0f4;color:#202b3d;border:0;border-radius:11px;font-weight:700}
+.music-badge{background:#ffffff30;border-radius:16px}
+.music-badge .icon-svg{width:28px;height:28px;filter:none}
+.pcfloat .tabs{margin-top:5px}
+.pcfloat .content{padding-bottom:22px}
+.pc .class-menu{display:none}
+.mobile .file strong{font-size:17px}
+.mobile .file small{font-size:12px}
+.mobile .speaker{font-size:14px;line-height:1.68;padding:14px 13px;margin-bottom:10px}
+.mobile .speaker .who,.mobile .speaker .time{font-size:12px}
+.mobile .sumcard{font-size:14px;line-height:1.65;padding:15px}
+.mobile .sumcard strong{font-size:14px}
+.mobile .tab{font-size:14px}
+@media(max-width:600px){
+  body{background:#fff}
+  .mobile,.homefloat,.other-app{width:100vw;height:100dvh;max-width:100vw;box-shadow:none}
+  .mobile .class-content{padding:14px 16px 30px}
+  .mobile .class-title{margin-bottom:17px}
+  .mobile .class-tools button:first-child{width:36px;height:36px}
+}
