@@ -1,0 +1,24 @@
+.mobile .card{touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.mobile .card.swiped .swipe-actions{z-index:2}
+.mobile .card.swiped .swipe-actions button{min-width:51px}
+.desktop-app img{display:block;width:60px;height:60px;border-radius:16px;box-shadow:0 5px 14px #2d4b7d2b;object-fit:cover}
+.record-notification{position:absolute;z-index:11;left:18px;right:18px;bottom:160px;width:calc(100% - 36px);min-height:76px;display:flex;align-items:center;gap:12px;padding:10px 13px;border:0;border-radius:19px;background:#25272edc;color:#fff;text-align:left;box-shadow:0 10px 30px #20304935;backdrop-filter:blur(16px)}
+.record-notification>img{width:48px;height:48px;flex:none;border-radius:12px;object-fit:cover}
+.record-notification-copy{min-width:0;flex:1;display:flex;flex-direction:column;gap:4px}
+.record-notification-copy strong{font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.record-notification-copy small{font-size:12px;color:#c9cfda;font-variant-numeric:tabular-nums}
+.notification-mic{display:grid;place-items:center;flex:none;width:24px;height:24px}
+.notification-mic img{width:20px;height:20px;filter:brightness(0) invert(1)}
+.homefloat .record-ball,.other-app .record-ball{bottom:82px}
+.lockscreen{overflow:hidden;background:linear-gradient(170deg,#fff9fc 0%,#fff2f7 60%,#eaf2ff 100%)}
+.lockscreen .status{color:#222}
+.lock-date{margin-top:68px;text-align:center;color:#da72a2;font-size:17px}
+.lock-clock{text-align:center;color:#e876a9;font-size:101px;font-weight:300;letter-spacing:-7px;line-height:1.2}
+.lock-art{position:absolute;left:-30px;right:-25px;bottom:170px;height:220px;overflow:hidden}
+.lock-art i{position:absolute;display:block;border-radius:50%;background:#b7ddff}
+.lock-art i:nth-child(1){width:340px;height:170px;left:-70px;bottom:-90px;transform:rotate(-18deg)}
+.lock-art i:nth-child(2){width:280px;height:150px;right:-70px;bottom:-70px;background:#91c9f5;transform:rotate(12deg)}
+.lock-art i:nth-child(3){width:90px;height:90px;left:38%;bottom:35px;background:#9dcdf3}
+.lockscreen .record-notification{bottom:117px}
+.lockscreen .record-ball{bottom:28px}
+.lock-unlock{position:absolute;left:0;right:0;bottom:12px;margin:auto;border:0;background:transparent;color:#5a6274;font-size:12px}
